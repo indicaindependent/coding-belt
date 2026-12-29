@@ -1,4 +1,10 @@
-ae5959aff276bc9341b0c5c2c85b93f59e324c9af17a680e7bb8b729d20a6359  ./README.md
+1f103c6a9dd07cd13a9a6f17ace6b813f47747eb9cb7e00488cb2073caaf91bb  ./.github/ISSUE_TEMPLATE/config.yml
+274abb7e43c3ef3e9f96c8a4fb98f1b88a3e38646d0f590aff31409daf87c14d  ./.github/ISSUE_TEMPLATE/report-wrong-answer.yml
+ca3d4a473210ad7bfe23e02ed12a07d4ec578023e6743d6ae3da9fca5af741b0  ./.github/workflows/check.yml
+9bc689cfc643a175728e2d9a80b14b15c6f24cfed82894456b947153bdffe4af  ./CONTRIBUTING.md
+f5b745ef98087f531e719ee8ca6a96809444573ecc7173c6fa68eaad39b3cc3f  ./LICENSE
+3918aeb03f7288d9c7c76d04d7e3fe3f6a5a0a002ac8af5a10056fa56c99c781  ./README.md
+44f46eef7fe498ca3dcabb500e815716a0cf2f7830d62d918b193a58e804918e  ./assets/banner.svg
 64dd6bc3ac4f1134f136a412ffa70f6778db289c4d8dc34041fe8f7250a23d38  ./code-languages/belt.json
 46ffb807bb9c64f1d98763d0987790bf62410066e921e28c4a04031b91857b64  ./code-languages/c-chamber.pack.json
 72dd152e39cfa564cd394634da7bccbc4d7405c66e052cac76d082975ad95b45  ./code-languages/cpp-chamber.pack.json
@@ -14,3 +20,5 @@ ad17d7f92f3296d01c688b8e9d8dfb977d03905c3d197584cedce3ed5f450374  ./code-languag
 5d74d234ff5352ebca4dad868f2936d037195c23aaecf953980cfa3d4b62a40d  ./code-languages/rust-chamber.pack.json
 9eb6befb0a7249e1abe32f275fc00a4a68bf367ab13be9216741699b4f8ed056  ./code-languages/swift-chamber.pack.json
 66ebaef895f42f7b3b1482c8329f42ef9e6c226453a0e25a528d43120d9660b6  ./code-languages/typescript-chamber.pack.json
+30925f6e666c442bfdafe11b125059376e9809f4cbc76b3d7a89c25a2cac0d64  ./tools/check_belt.py
+c25202e5773ba69197c44e0b6312638c57999fd362cd2268a75ca71763482b95  ./tools/make_belt.py
