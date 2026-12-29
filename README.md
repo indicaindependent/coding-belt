@@ -2,6 +2,12 @@
 
 One expert belt with a chamber for each of 14 top programming languages, for local AI assistants that load the pin0-pack/2 format. Part of the expert belts family (see the expert-belts repo).
 
+## Download
+
+**[Download coding-belt.zip](https://github.com/indicaindependent/coding-belt/releases/latest/download/coding-belt.zip)** from the [latest release](https://github.com/indicaindependent/coding-belt/releases/latest). Check it against that release's `SHA256SUMS`.
+
+In PHD Gatlin, click **Add belts** in the drum on the left and choose the zip. Don't unzip it first.
+
 ## Why these 14
 
 Chosen from the TIOBE index for December 2026 (Python, C, Java, C++, C#, JavaScript, R, Rust, PHP, Go, Swift, Dart rank in its top 20) and the Stack Overflow 2026 developer survey (TypeScript and PowerShell are in its top 10). SQL and Bash are left out on purpose. PowerShell is included because no published belt covers it. Languages that are niche, legacy or aimed at children (Visual Basic, Scratch, MATLAB, Perl, Fortran, Assembly, Delphi) are out.
