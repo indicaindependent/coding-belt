@@ -4,7 +4,7 @@ One expert belt with a chamber for each of 14 top programming languages, for loc
 
 ## Why these 14
 
-Chosen from the TIOBE index for December 2026 (Python, C, Java, C++, C#, JavaScript, R, Rust, PHP, Go, Swift, Dart rank in its top 20) and the Stack Overflow 2026 developer survey (TypeScript and PowerShell are in its top 10). SQL and Bash are left out on purpose: the expert-belts family already has SQL and command-line experts. Languages that are niche, legacy or aimed at children (Visual Basic, Scratch, MATLAB, Perl, Fortran, Assembly, Delphi) are out.
+Chosen from the TIOBE index for December 2026 (Python, C, Java, C++, C#, JavaScript, R, Rust, PHP, Go, Swift, Dart rank in its top 20) and the Stack Overflow 2026 developer survey (TypeScript and PowerShell are in its top 10). SQL and Bash are left out on purpose. PowerShell is included because no published belt covers it. Languages that are niche, legacy or aimed at children (Visual Basic, Scratch, MATLAB, Perl, Fortran, Assembly, Delphi) are out.
 
 | Slot | Chamber |
 |---|---|
