@@ -1,0 +1,80 @@
+{
+ "format": "pin0-belt/1",
+ "belt_id": "code-languages",
+ "title": "Belt 10: Ultimate Coding Skill Set",
+ "version": "2026.12.29",
+ "released_at": "2026-12-29T19:36:33Z",
+ "license": "CC-BY-4.0",
+ "cartridges": [
+  {
+   "slot": "01",
+   "cartridge_id": "python-chamber",
+   "sha256": "72d35154864cd4c806d28abeba0b0ec48602c983ec4a9c90409949ee757f7114"
+  },
+  {
+   "slot": "02",
+   "cartridge_id": "javascript-chamber",
+   "sha256": "ad17d7f92f3296d01c688b8e9d8dfb977d03905c3d197584cedce3ed5f450374"
+  },
+  {
+   "slot": "03",
+   "cartridge_id": "typescript-chamber",
+   "sha256": "66ebaef895f42f7b3b1482c8329f42ef9e6c226453a0e25a528d43120d9660b6"
+  },
+  {
+   "slot": "04",
+   "cartridge_id": "java-chamber",
+   "sha256": "ef51ac69fbc6de8d8f8a3a11665af9c4575a07bb7aec63c655a65f42059a1b3d"
+  },
+  {
+   "slot": "05",
+   "cartridge_id": "csharp-chamber",
+   "sha256": "50d2a1b3b218c330303cb95499f7421bbb57150f82b59517ceaf26d765c84826"
+  },
+  {
+   "slot": "06",
+   "cartridge_id": "cpp-chamber",
+   "sha256": "72dd152e39cfa564cd394634da7bccbc4d7405c66e052cac76d082975ad95b45"
+  },
+  {
+   "slot": "07",
+   "cartridge_id": "c-chamber",
+   "sha256": "46ffb807bb9c64f1d98763d0987790bf62410066e921e28c4a04031b91857b64"
+  },
+  {
+   "slot": "08",
+   "cartridge_id": "r-chamber",
+   "sha256": "9a13dd953808da5fc8a2cc562dbe8120ae20febd8f6e4f11f3a790e6ab487ed2"
+  },
+  {
+   "slot": "09",
+   "cartridge_id": "rust-chamber",
+   "sha256": "5d74d234ff5352ebca4dad868f2936d037195c23aaecf953980cfa3d4b62a40d"
+  },
+  {
+   "slot": "10",
+   "cartridge_id": "php-chamber",
+   "sha256": "6317cd4eb05aecf59bf1de1e64a9312052449a279799b02cc380dc6fff71b14e"
+  },
+  {
+   "slot": "11",
+   "cartridge_id": "go-chamber",
+   "sha256": "190af9b92ab23507bebb62b27afc6310ff2812443898fd894a2055272e72b55f"
+  },
+  {
+   "slot": "12",
+   "cartridge_id": "swift-chamber",
+   "sha256": "9eb6befb0a7249e1abe32f275fc00a4a68bf367ab13be9216741699b4f8ed056"
+  },
+  {
+   "slot": "13",
+   "cartridge_id": "dart-chamber",
+   "sha256": "3f89c8134825b3ef08c33728f1b8ef96166cc0b6ee654fc7ae73c6504128f114"
+  },
+  {
+   "slot": "14",
+   "cartridge_id": "powershell-chamber",
+   "sha256": "9dc8261bc516b9379da3ee58e7f7fe914d4fc4ddaeda991a532e3a876089c7d7"
+  }
+ ]
+}
